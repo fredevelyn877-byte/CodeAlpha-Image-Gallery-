@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frame & Focus | Favorites</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">FRAME<span>&</span>FOCUS</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="categories.html">Categories</a>
+      <a href="favorites.html" class="active">Favorites</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+
+    <section class="page-intro">
+      <p class="eyebrow">YOUR PERSONAL COLLECTION</p>
+      <h1>Photos worth<br><span>keeping.</span></h1>
+      <p>Your favourite photographs, all in one place.</p>
+    </section>
+
+    <section class="gallery-section">
+
+      <div class="section-heading">
+        <h2>Saved photographs</h2>
+        <a href="gallery.html" class="text-link">Explore more ↗</a>
+      </div>
+
+      <div class="photo-grid gallery-grid" id="favoritesGrid"></div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="logo">FRAME<span>&</span>FOCUS</a>
+    <p>Collecting moments. Capturing perspectives.</p>
+    <p class="copyright">© 2026 Frame & Focus. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
